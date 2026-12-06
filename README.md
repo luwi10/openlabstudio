@@ -1,17 +1,17 @@
-# OpenLab
+# OpenLab Studio
 
-OpenLab is an early-stage project under active development. Expect the API to change; there is not much to see here yet.
+OpenLab Studio is an early-stage project under active development. Expect the API to change; there is not much to see here yet.
 
 ## Installation
 
 ```bash
-pip install openlabs
+pip install openlabstudio
 ```
 
 ## Usage
 
 ```python
-import openlabs
+import openlabstudio
 ```
 
 ## License
