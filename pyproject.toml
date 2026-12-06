@@ -1,0 +1,18 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "openlabs"
+version = "0.0.1"
+description = "OpenLab – early-stage project, under active development"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "GPL-3.0-or-later"
+license-files = ["LICENSE"]
+authors = [
+    { name = "Lukas Winklhofer", email = "winkllu@web.de" },
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["openlabs"]
