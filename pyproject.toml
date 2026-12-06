@@ -15,4 +15,4 @@ authors = [
 ]
 
 [tool.hatch.build.targets.wheel]
-packages = ["openlabstudio"]
+packages = ["openlab"]

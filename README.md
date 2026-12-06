@@ -11,7 +11,7 @@ pip install openlabstudio
 ## Usage
 
 ```python
-import openlabstudio
+import openlab
 ```
 
 ## License
