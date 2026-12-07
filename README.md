@@ -1,11 +1,11 @@
-# OpenLab Studio
+# OpenLab Code
 
-OpenLab Studio is an early-stage project under active development. Expect the API to change; there is not much to see here yet.
+OpenLab Code is an early-stage project under active development. Expect the API to change; there is not much to see here yet.
 
 ## Installation
 
 ```bash
-pip install openlabstudio
+pip install openlab-code
 ```
 
 ## Usage

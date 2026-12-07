@@ -3,9 +3,9 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "openlabstudio"
+name = "openlab-code"
 version = "0.0.1"
-description = "OpenLab Studio – early-stage project, under active development"
+description = "OpenLab Code – early-stage project, under active development"
 readme = "README.md"
 requires-python = ">=3.9"
 license = "GPL-3.0-or-later"
